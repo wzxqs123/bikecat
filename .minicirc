@@ -1,0 +1,13 @@
+// .minicirc
+{
+  "weixin": {
+    "appid": "wxcec45812a8d71071",
+    "privateKeyPath": "key/private.wxcec45812a8d71071.key",
+    "projectPath": "dist/build/mp-weixin",
+    "robot":1,
+    "setting":{
+      "minify":true
+    }
+  },
+  "desc": "版本描述"
+}

@@ -1,0 +1,7 @@
+:root,
+page {
+  --wot-color-theme: #00d7e5;
+  --wot-collapse-side-padding: 0rpx;
+  --wot-button-primary-bg-color: #00d7e5;
+  --wot-calendar-range-color: rgba(25, 212, 224, 0.1);
+}
